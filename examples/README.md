@@ -1,9 +1,9 @@
 # 参考实现索引
 
-查已获真机认可的交互结构，不照抄皮肤。表中的固定快照用于核对这次报告，引用到当前代码不等于给每个新改动颁发验收。
+查结构与工程实践，不照抄单品皮肤。引用源码快照不等于所有新条款均已真机验收；各仓当前待对齐项见 [反向符合度报告](../CONFORMANCE.md)。
 
-| 游戏仓库 | 视觉身份 | Token 源 | DESIGN 文档 | 首页形态与参考地位 |
+| 游戏仓库 | 单品名片 | Token 源与镜像 | 根目录 DESIGN | 当前最值得参考的实现 |
 | --- | --- | --- | --- | --- |
-| [胡闹运动会](https://github.com/qiuh23/magical-athlete-online) | 蓝、黄、草绿与硬阴影的嘉年华赛场。 | [src/client/ui-theme.css](https://github.com/qiuh23/magical-athlete-online/blob/7e542f72d6affae64a7bed39e723dd89d36d5898/src/client/ui-theme.css) | 无现行根目录 DESIGN；[旧入口设计稿](https://github.com/qiuh23/magical-athlete-online/blob/7e542f72d6affae64a7bed39e723dd89d36d5898/docs/qa/entry-design/DESIGN.md)仅历史。 | 主视觉和入口集中、顶栏图标化。已认可的是范式，不代表现行 tab、表单及对局导航都符合新文档。 |
-| [巫师牌](https://github.com/qiuh23/wizard-friends) | 烛光、深青毡面、金色、衬线牌桌。 | [src/ui/theme.css](https://github.com/qiuh23/wizard-friends/blob/0295faf27338682ad92b30e2c6586ce0063f9b47/src/ui/theme.css) | 未找到 DESIGN.md；[阶段 4 文档](https://github.com/qiuh23/wizard-friends/blob/0295faf27338682ad92b30e2c6586ce0063f9b47/docs/qa/ui-overhaul/phase-4.md)不是替代件。 | [#57](https://github.com/qiuh23/wizard-friends/pull/57)按范式改造完成的实现：满幅舞台、三格入口、独立加入窗；新版真机确认未核实，不是原始模板。 |
-| [卡坦岛](https://github.com/qiuh23/catan-friends) | 暖白、海水、实体低多边形的海岸桌面。 | [src/tokens.css](https://github.com/qiuh23/catan-friends/blob/68694c287189e1984ddeca61e9df9c79e0f43236/src/tokens.css) | [DESIGN.md](https://github.com/qiuh23/catan-friends/blob/68694c287189e1984ddeca61e9df9c79e0f43236/DESIGN.md)、[.impeccable/design.json](https://github.com/qiuh23/catan-friends/blob/68694c287189e1984ddeca61e9df9c79e0f43236/.impeccable/design.json) | 以满屏地图、一个紧凑动作坞作为简洁度参照；[#39](https://github.com/qiuh23/catan-friends/pull/39)只改首页 2D／3D 控制条，新提交不等于独立真机确认。 |
+| [胡闹运动会](https://github.com/qiuh23/magical-athlete-online)（`e83b2f5`） | 纸面嘉年华：暖纸、明黄/赛旗红、硬阴影、正交 3D 赛场 | `src/client/ui-theme.css` + `.impeccable/design.json` | [DESIGN.md](https://github.com/qiuh23/magical-athlete-online/blob/e83b2f5/DESIGN.md) | 统一「一起玩」大厅发布配置（`lobby/config.json`）、候场可点击复制房间码、可折叠 `ChoiceDock` 与 `ResizeObserver` HUD 几何测量。 |
+| [巫师牌](https://github.com/qiuh23/wizard-friends)（`e6d93a2`） | 烛光牌桌：深青毡、黄铜金、本地 `Noto Serif SC`、3D 烛光桌 | `src/ui/theme.css` + `.impeccable/design.json` | [DESIGN.md](https://github.com/qiuh23/wizard-friends/blob/e6d93a2/DESIGN.md) | 最接近目标的一屏四层首页骨架（左上唯一归航、三格动作坞、独立进房弹窗、底行恢复与默认折叠目录）、本地自托管显示字体子集、选牌预览→确认两段式防误触。 |
+| [卡坦岛](https://github.com/qiuh23/catan-friends)（`68694c2`） | 海岸实体桌：海面青、暖纸、墨青与陶橙、五资源地形色 | `src/tokens.css` + `.impeccable/design.json` | [DESIGN.md](https://github.com/qiuh23/catan-friends/blob/68694c2/DESIGN.md) | 活体 3D 首页舞台契约（本地循环建造、交互打断、隐藏暂停、仅留 2D/3D）、双频道 `NoticeQueue`（去重/排队/合并/弹窗暂停）、避让数字与 HUD 的地图气泡、强制任务可收起重开。 |
