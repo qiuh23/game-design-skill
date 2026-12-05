@@ -1,28 +1,14 @@
 ---
 name: game-design-skill
-description: 为 Qiu 的好友房网页游戏家族设计或施工 UI 时使用，包括新游戏接入、家族器物工艺与记忆点、首页与房间外壳、90%+ 纯净主舞台局内交互文法、设计 token 和双站验收。
+description: Design and aesthetic judgment for Qiu's friends-room tabletop web games.
 ---
 
-# 好友房网页游戏设计
+# Tabletop Family Design Judgment
 
-**统一器物工艺、空间骨架和动词；保留单品皮肤、主舞台与桌游气质。**
+**Unify studio craft (L1) and spatial/action grammar (L2); preserve each game's irreplaceable skin and stage (L3).**
 
-三层结构决定什么统一、什么独立：
-1. **L1 家族器物工艺**：统一实体桌游触感（去重度毛玻璃）、图标笔触、标尺与三大品牌记忆点——任意两款游戏放一起，一眼认出同一家工作室出品。
-2. **L2 空间与操作文法**：统一一屏首页、顶栏归航、退房语义、减负候场壳层，以及 **90%+ 纯净主舞台、四角微芯片、局内房号收菜单首行、非己方回合零动作坞、拖镜头自动淡隐**——朋友换一款游戏，零再学习成本。
-3. **L3 单品桌游名片**：保留各游戏不可互换的配色、材质、自托管展示字体、主视觉舞台和招牌动效——任意一页截图，一眼认出是哪款游戏。
+- **L1 (Craft)**: Tactile tabletop materials across all games so any two games feel made by the same studio.
+- **L2 (Grammar)**: Consistent home entry, lobby return vs room leave semantics, and 90%+ pure in-game stage so friends switch games with zero relearning.
+- **L3 (Identity)**: Distinct palette, materials, self-hosted display typography, and living stage centerpiece so any screenshot is immediately recognizable as that specific game.
 
-统一到第一条和第二条通过为止，第三条不能破。
-
-## 红线和索引
-
-- 判断统一边界、品味裁决与反面判例：[哲学与判例](references/philosophy.md)。
-- 查家族器物工艺、品牌记忆点三件套、3D 渲染底线与活体首页契约：[器物工艺与品牌记忆](references/craft-and-identity.md)。
-- 查字阶、间距、圆角、阴影、焦点（`3px/3px`）、小芯片大热区（`≥44×44px`）、断点与语义色规则：[令牌标尺](references/tokens.md)。
-- 搭首屏、动作坞、独立进房弹窗与降级区：[首页范式](references/homepage.md)；一屏直达、严格三格主入口，不把进房表单铺在首页。
-- 改顶栏、候场、对局外壳或离开/退房路径：[房间外壳与导航矩阵](references/room-chrome.md)；**返回游戏大厅永不触发退房或释位；候场房号顶栏 1 步复制，局内收菜单首行 2 步复制**。
-- 改局内 HUD、镜头与淡隐、操作防误触、反馈与气泡避让：[局内交互文法](references/in-game-ux.md)；**90%+ 纯净主舞台、四角微芯片、非己方回合零动作坞、拖镜头自动淡隐**。
-- 改按钮、标题、状态或可访问名称：[文案词表](references/copy-glossary.md)；高频动词全家族逐字一致。
-- 改双站构建或「一起玩」统一大厅接入：[平台与版本](references/platforms.md)；不拿 CSS 替代业务版本策略。
-- 施工、组合测试、上线与真机验收：[工作流](references/workflow.md)；只动展示层（协议缺陷单独评估），构建通过不等于真机验收。
-- 接入新游戏或同步审查：[设计文档模板](templates/DESIGN.template.md)、[接入清单](templates/new-game-checklist.md)、[参考实现索引](examples/README.md)与[反向符合度报告](CONFORMANCE.md)。
+Unify until L1 and L2 hold; never flatten L3. See [references/judgment.md](references/judgment.md).

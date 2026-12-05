@@ -1,0 +1,14 @@
+{
+  "name": "game-design-skill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Executable UI craft contracts, linters, geometry/protocol verifiers, and conformance CLI for Qiu's friends-room web games.",
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "audit": "node src/cli.ts --self"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}

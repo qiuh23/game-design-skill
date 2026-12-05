@@ -1,0 +1,32 @@
+{
+  "extensions": {
+    "tokens": {
+      "--primary": "#173e33",
+      "--on-primary": "#ffffff",
+      "--text": "#222222",
+      "--muted": "#595959",
+      "--paper": "#ffffff",
+      "--paper-night": "#eee0c8",
+      "--ui-focus": "#254de4",
+      "--ui-touch-size": "44px",
+      "--shadow-1": "0 1px 2px #222",
+      "--shadow-2": "0 2px 4px #222",
+      "--shadow-3": "0 4px 8px #222",
+      "--radius-sm": "99px",
+      "--radius-md": "12px",
+      "--radius-lg": "14px",
+      "--radius-pill": "999px",
+      "--radius-circle": "50%",
+      "--z-base": "0",
+      "--z-sticky": "10",
+      "--z-dock": "20",
+      "--z-banner": "30",
+      "--z-menu": "40",
+      "--z-modal": "50",
+      "--z-toast": "60",
+      "--duration-1": "120ms",
+      "--duration-2": "180ms",
+      "--duration-3": "240ms"
+    }
+  }
+}

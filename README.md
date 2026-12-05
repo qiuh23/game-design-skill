@@ -1,12 +1,8 @@
 # Game Design Skill
 
-Qiu 的「一起玩」好友房网页游戏家族设计规范、品牌记忆点标准、90%+ 纯净主舞台局内操作文法与施工流程。本仓库只存放共同规范与验收基线，不放游戏代码、美术资产或跨仓共享组件包；每款游戏保留自己的 `DESIGN.md`、唯一 token 源与独立部署。
+Executable UI craft contracts, linters, geometry/protocol verifiers, and minimal judgment rules for Qiu's friends-room web games.
 
-- 执行任何 UI 改造或新游戏设计前，先读 [SKILL.md](SKILL.md)，按任务加载对应 `references/`。
-- 新游戏从零接入，使用 [DESIGN 模板](templates/DESIGN.template.md) 与 [从零到上线清单](templates/new-game-checklist.md)，先定单品桌游名片，再套家族器物工艺与交互骨架。
-- 查看胡闹运动会、巫师牌、卡坦岛三款现行实现的视觉名片与最新参考快照，见 [参考实现索引](examples/README.md) 与 [反向符合度报告](CONFORMANCE.md)。
-
-## 版本演进
-
-- **2026-12-04**：承接卡坦岛（PR #50）、胡闹运动会（PR #100/#101）与巫师牌（PR #72）三仓最新设计与实机验收，正式将 **90%+ 纯净主舞台、四角微芯片 + 单一顶中状态中枢、局内房号收菜单首行、非己方回合零动作坞（含牌类 36px 自动半沉底）、拖镜头自动淡隐（`opacity: 0.12`）** 以及去重度毛玻璃、单共享 WebGL 槽、浮层防穿透、候场/结算减负固化为全家族规范，并刷新三仓 HEAD 索引与符合度基线。
-- **2026-11-30**：在 2026-11-16 草案基础上，经 Qiu 确认升级为「器物工艺 / 空间与操作文法 / 单品桌游名片」三层体系，补齐品牌记忆点三件套、局内交互与双频道通知规范，并对齐阶段 4 三仓代码快照。
+- `npm test` — run unit and verifier test suite (`test/*.test.ts`)
+- `npm run audit` — self-audit contracts and fixtures (`node src/cli.ts --self`)
+- `node src/cli.ts --repo <dir>` — audit a game repository
+- [SKILL.md](SKILL.md) & [AGENTS.md](AGENTS.md) — irreducible design judgment and unlintable guardrails

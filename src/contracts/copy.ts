@@ -1,0 +1,71 @@
+export const CANONICAL_COPY = {
+  createRoom: '创建房间',
+  joinRoom: '加入房间',
+  soloPractice: '单人练习',
+  returnLobby: '返回游戏大厅',
+  rules: '玩法规则',
+  noPublicRooms: '暂无公开房间',
+  copyRoomCode: '复制房间码',
+  copiedRoomCode: '已复制房间码',
+  inviteFriends: '邀请朋友',
+  copiedInviteLink: '已复制邀请链接',
+  leaveRoom: '退出房间',
+  disbandRoom: '解散房间',
+  startGame: '开始游戏',
+  ready: '准备',
+  cancelReady: '取消准备',
+  statusReady: '已准备',
+  statusNotReady: '未准备',
+  hostTag: '房主',
+  addBot: '加电脑',
+  fillBots: '一键补齐电脑',
+  spectate: '观战',
+  pauseGame: '暂停对局',
+  resumeGame: '继续对局',
+  resumeShort: '继续',
+  stashModal: '暂收看盘面',
+  playAgain: '再来一局',
+  nextMatch: '前往下一场',
+  continueMatch: '继续本局',
+  endAndLeave: '结束并离开',
+  resetCamera: '复位视角',
+  overviewMap: '总览全图',
+  focusCamera: '回到焦点',
+  actNow: '立即操作',
+  offerReceived: '收到报价',
+  scoreboardTotal: '总分榜',
+  scoreboardRounds: '逐轮明细',
+  eventLog: '事件记录',
+  reviewLastTrick: '回看上一墩',
+} as const;
+
+export const BANNED_SYNONYMS = [
+  { banned: '开桌 / 加入', canonical: CANONICAL_COPY.createRoom, context: '首页开房主按钮' },
+  { banned: '创建好友房间', canonical: CANONICAL_COPY.createRoom, context: '首页开房主按钮' },
+  { banned: '规则', canonical: CANONICAL_COPY.rules, context: '玩法说明的独立按钮、无障碍名或标题' },
+  { banned: '游戏规则', canonical: CANONICAL_COPY.rules, context: '玩法说明' },
+  { banned: '玩法指南', canonical: CANONICAL_COPY.rules, context: '玩法说明' },
+  { banned: '暂无在线房间', canonical: CANONICAL_COPY.noPublicRooms, context: '公开房间空状态' },
+  { banned: '邀请好友', canonical: CANONICAL_COPY.inviteFriends, context: '分享链接按钮' },
+  { banned: '复制邀请链接', canonical: CANONICAL_COPY.inviteFriends, context: '分享链接按钮' },
+  { banned: '离开房间', canonical: CANONICAL_COPY.leaveRoom, context: '主动退出座位' },
+  { banned: '开始探索', canonical: CANONICAL_COPY.startGame, context: '房主开局主按钮' },
+  { banned: '复位棋盘视角', canonical: CANONICAL_COPY.resetCamera, context: '镜头复位按钮' },
+] as const;
+
+export const A11Y_LABELS = {
+  returnLobby: CANONICAL_COPY.returnLobby,
+  copyRoomCode: CANONICAL_COPY.copyRoomCode,
+  rules: CANONICAL_COPY.rules,
+  pauseGame: CANONICAL_COPY.pauseGame,
+  resumeGame: CANONICAL_COPY.resumeGame,
+} as const;
+
+export const CONTEXTUAL_COPY = {
+  practiceModes: ['纯练习', '人机对战'],
+  botDifficultyExamples: ['简单', '策略'],
+  decisionRestoreExamples: ['去弃牌', '继续弃牌', '继续选择', '继续投票'],
+  catanEventLog: '岛屿记事',
+} as const;
+
+export const TRAILING_ARROW_PATTERN = /→\s*$/;
