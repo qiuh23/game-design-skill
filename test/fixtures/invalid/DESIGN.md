@@ -1,26 +1,26 @@
 ---
-name: "游戏名 · 视觉名片"
+name: "验收示例 · 视觉名片"
 description: "一句话说明展现的桌游世界与玩家正在做什么"
 colors:
-  primary: "<主操作色 token>"
-  text: "<正文 token>"
-  muted: "<次级文字 token>"
-  paper: "<表面 token>"
-  line: "<边框 token>"
-  accent: "<强调 token>"
-  focus: "<焦点 token>"
+  primary: "#173e33"
+  text: "#222222"
+  muted: "#595959"
+  paper: "#ffffff"
+  line: "#777777"
+  accent: "#173e33"
+  focus: "#254de4"
 typography:
   body:
-    fontFamily: "<正文字体栈>"
+    fontFamily: "system-ui, sans-serif"
     fontSize: "14px"
     lineHeight: 1.5
   title:
-    fontFamily: "<自托管显示字体栈>"
+    fontFamily: "Fixture Display, serif"
     fontSize: "32px"
     fontWeight: 700
 rounded:
-  control: "<8px | 12px | 14px>"
-  panel: "<12px | 14px>"
+  control: "8px"
+  panel: "12px"
   pill: "999px"
 spacing:
   sm: "8px"
@@ -28,16 +28,16 @@ spacing:
   lg: "24px"
 focus:
   width: "3px"
-  offset: "3px"
+  offset: "1px"
 components:
   button-primary:
     backgroundColor: "{colors.primary}"
-    textColor: "<对应文字 token>"
+    textColor: "#ffffff"
     rounded: "{rounded.control}"
     padding: "12px 16px"
 ---
 
-# 游戏名 · 视觉名片
+# 验收示例 · 视觉名片
 
 ## Overview
 定义牌桌／棋盘／赛道的视觉主次与实体器物触感（无重度毛玻璃），说明任意截图凭什么一眼认出本游戏，以及如何承接「一起玩」家族器物工艺与 90%+ 纯净主舞台文法。
