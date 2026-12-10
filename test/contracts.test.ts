@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
-  AUTO_PEEK_EXPOSED_PX, AUTO_PEEK_TRANSITION_MS, DRAG_FADE_CONTRACT, DragFadeController,
-  STANDARD_VIEWPORTS, renderDesignTemplate, resolveActionDockState,
+  AUTO_PEEK_EXPOSED_PX, AUTO_PEEK_TRANSITION_MS, CHAT_OVERLAY_CONTRACT, DRAG_FADE_CONTRACT,
+  DragFadeController, STAGE_READABILITY_CONTRACT, STANDARD_VIEWPORTS, renderDesignTemplate,
+  resolveActionDockState,
 } from '../src/contracts/index.ts';
 import type { ActionDockState, TurnUiInput } from '../src/contracts/index.ts';
 import { lintDesignDoc, parseDesignFrontmatter } from '../src/linters/lint-design-doc.ts';
@@ -142,4 +143,18 @@ test('renderDesignTemplate produces a valid DESIGN.md skeleton and safely insert
   assert.equal(parseDesignFrontmatter(named).name, '卡坦岛 "测试" $& · 视觉名片');
   assert.match(named, /^# 卡坦岛 "测试" \$& · 视觉名片$/m);
   assert.deepEqual(lintDesignDoc(named), []);
+});
+
+test('chat overlay and 3D stage readability contracts encode studio-wide standards', () => {
+  assert.deepEqual(CHAT_OVERLAY_CONTRACT.enabledEditions, ['global']);
+  assert.deepEqual(CHAT_OVERLAY_CONTRACT.disabledEditions, ['cn']);
+  assert.equal(CHAT_OVERLAY_CONTRACT.panelMode, 'anchored-non-modal');
+  assert.equal(CHAT_OVERLAY_CONTRACT.forbidCenteredModalBackdrop, true);
+  assert.equal(CHAT_OVERLAY_CONTRACT.previewOnLiveIncoming, true);
+  assert.equal(CHAT_OVERLAY_CONTRACT.previewDurationMs, 8000);
+  assert.equal(CHAT_OVERLAY_CONTRACT.unreadBadgeCap, 99);
+  assert.equal(STAGE_READABILITY_CONTRACT.forbidPermanentSidebars, true);
+  assert.equal(STAGE_READABILITY_CONTRACT.forbidPermanent3dLabels, true);
+  assert.equal(STAGE_READABILITY_CONTRACT.requireBuildingSilhouetteContrast, true);
+  assert.equal(STAGE_READABILITY_CONTRACT.requireCategoryVisualIdentity, true);
 });

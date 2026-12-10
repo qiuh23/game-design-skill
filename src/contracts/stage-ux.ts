@@ -22,6 +22,29 @@ export const DRAG_FADE_CONTRACT = {
   exemptLayers: ['dialog', 'decision-dock', 'dice-overlay', 'toast'],
 } as const;
 
+export const CHAT_OVERLAY_CONTRACT = {
+  enabledEditions: ['global'] as const,
+  disabledEditions: ['cn'] as const,
+  panelMode: 'anchored-non-modal',
+  anchorRelativeTo: 'chat-trigger',
+  mountOutsideGameRoot: true,
+  forbidCenteredModalBackdrop: true,
+  previewOnLiveIncoming: true,
+  previewDurationMs: 8000,
+  previewExitMs: 220,
+  previewSilentOn: ['own-message', 'initial-hydration', 'reconnect-backlog', 'open-chat', 'open-modal'] as const,
+  previewClickAction: 'open-chat',
+  unreadBadgeCap: 99,
+} as const;
+
+export const STAGE_READABILITY_CONTRACT = {
+  glanceableInfoPlacement: 'compact-hud-strips',
+  forbidPermanentSidebars: true,
+  forbidPermanent3dLabels: true,
+  requireBuildingSilhouetteContrast: true,
+  requireCategoryVisualIdentity: true,
+} as const;
+
 export function resolveActionDockState(input: TurnUiInput): ActionDockState {
   const state: ActionDockState = {
     mountPrimaryDock: false,
