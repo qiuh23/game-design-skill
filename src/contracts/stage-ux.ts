@@ -45,6 +45,33 @@ export const STAGE_READABILITY_CONTRACT = {
   requireCategoryVisualIdentity: true,
 } as const;
 
+export const TRANSIENT_FEEDBACK_CONTRACT = {
+  phaseBannerMode: 'non-blocking-horizontal-slash',
+  phaseBannerMaxMs: 1200,
+  forbidPhaseBannerModalBackdrop: true,
+  triggerFeedPlacement: 'top-edge-stack',
+  triggerFeedMaxVisible: 3,
+  triggerFeedPointerEvents: 'none',
+  requireLocalizedDeltaPills: true,
+  respectReducedMotion: true,
+} as const;
+
+export const TACTICAL_HELPER_CONTRACT = {
+  anchorRelativeTo: 'primary-action',
+  maxLines: 1,
+  riskTiers: ['safe', 'caution', 'danger'] as const,
+  requireTabularNums: true,
+  forbidLeakingHiddenState: true,
+} as const;
+
+export const INSPECTOR_MATRIX_CONTRACT = {
+  desktopLayout: 'two-column-summary-and-tabs',
+  deckViewMode: 'grouped-visual-card-matrix',
+  showEmptySlotWatermarks: true,
+  showDraftTargetSlotArrow: true,
+  forbidHeavyBackdropBlur: true,
+} as const;
+
 export function resolveActionDockState(input: TurnUiInput): ActionDockState {
   const state: ActionDockState = {
     mountPrimaryDock: false,
