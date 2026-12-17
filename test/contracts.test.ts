@@ -1,8 +1,10 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
-  AUTO_PEEK_EXPOSED_PX, AUTO_PEEK_TRANSITION_MS, CHAT_OVERLAY_CONTRACT, DRAG_FADE_CONTRACT,
-  DragFadeController, STAGE_READABILITY_CONTRACT, STANDARD_VIEWPORTS, renderDesignTemplate,
+  AUTO_PEEK_EXPOSED_PX, AUTO_PEEK_TRANSITION_MS, CHAT_OVERLAY_CONTRACT, DIEGETIC_TELEMETRY_CONTRACT,
+  DRAG_FADE_CONTRACT, DragFadeController, INSPECTOR_MATRIX_CONTRACT, LOADING_PERFORMANCE_CONTRACT,
+  QUIET_LUXURY_CONTRACT, RADII, STAGE_3D_MATERIAL_CONTRACT, STAGE_READABILITY_CONTRACT,
+  STANDARD_VIEWPORTS, TACTICAL_HELPER_CONTRACT, TRANSIENT_FEEDBACK_CONTRACT, renderDesignTemplate,
   resolveActionDockState,
 } from '../src/contracts/index.ts';
 import type { ActionDockState, TurnUiInput } from '../src/contracts/index.ts';
@@ -157,4 +159,43 @@ test('chat overlay and 3D stage readability contracts encode studio-wide standar
   assert.equal(STAGE_READABILITY_CONTRACT.forbidPermanent3dLabels, true);
   assert.equal(STAGE_READABILITY_CONTRACT.requireBuildingSilhouetteContrast, true);
   assert.equal(STAGE_READABILITY_CONTRACT.requireCategoryVisualIdentity, true);
+});
+
+test('quiet luxury, 3D diegetic telemetry, transient feedback, tactical helper, and inspector contracts hold', () => {
+  assert.equal(RADII.xs, 4);
+  assert.equal(QUIET_LUXURY_CONTRACT.matteGroundTargetMinPct, 80);
+  assert.equal(QUIET_LUXURY_CONTRACT.forbidOrnateFiligreeSpam, true);
+  assert.equal(QUIET_LUXURY_CONTRACT.forbidGarishNeonOrGoldGlare, true);
+  assert.equal(QUIET_LUXURY_CONTRACT.requireL3MaterialTranslation, true);
+
+  assert.deepEqual(STAGE_3D_MATERIAL_CONTRACT.depthLayerOrder, [
+    'environment-ground', 'sculpted-table-frame', 'matte-play-surface', 'high-contrast-pieces',
+  ]);
+  assert.equal(STAGE_3D_MATERIAL_CONTRACT.requireLitCardFaces, true);
+  assert.equal(STAGE_3D_MATERIAL_CONTRACT.requireStandardTierPmrem, true);
+  assert.equal(STAGE_3D_MATERIAL_CONTRACT.forbidDroppingSpatialAnchorsOnCompact, true);
+
+  assert.equal(DIEGETIC_TELEMETRY_CONTRACT.preferDiegeticOverFloatingHud, true);
+  assert.equal(DIEGETIC_TELEMETRY_CONTRACT.rimGlowMode, 'subtle-recessed-channel');
+  assert.equal(DIEGETIC_TELEMETRY_CONTRACT.forbidFullTableRainbowSweep, true);
+
+  assert.equal(TRANSIENT_FEEDBACK_CONTRACT.phaseBannerMode, 'non-blocking-horizontal-slash');
+  assert.equal(TRANSIENT_FEEDBACK_CONTRACT.phaseBannerMaxMs, 1200);
+  assert.equal(TRANSIENT_FEEDBACK_CONTRACT.forbidPhaseBannerModalBackdrop, true);
+  assert.equal(TRANSIENT_FEEDBACK_CONTRACT.triggerFeedMaxVisible, 3);
+  assert.equal(TRANSIENT_FEEDBACK_CONTRACT.triggerFeedPointerEvents, 'none');
+
+  assert.equal(TACTICAL_HELPER_CONTRACT.anchorRelativeTo, 'primary-action');
+  assert.deepEqual(TACTICAL_HELPER_CONTRACT.riskTiers, ['safe', 'caution', 'danger']);
+  assert.equal(TACTICAL_HELPER_CONTRACT.forbidLeakingHiddenState, true);
+
+  assert.equal(INSPECTOR_MATRIX_CONTRACT.desktopLayout, 'two-column-summary-and-tabs');
+  assert.equal(INSPECTOR_MATRIX_CONTRACT.deckViewMode, 'grouped-visual-card-matrix');
+  assert.equal(INSPECTOR_MATRIX_CONTRACT.forbidHeavyBackdropBlur, true);
+
+  assert.equal(LOADING_PERFORMANCE_CONTRACT.homeZero3dRequests, true);
+  assert.equal(LOADING_PERFORMANCE_CONTRACT.lazyLoad3dOnMatchEntry, true);
+  assert.equal(LOADING_PERFORMANCE_CONTRACT.requirePersistentCanvas, true);
+  assert.equal(LOADING_PERFORMANCE_CONTRACT.requireShaderAndTextureWarmup, true);
+  assert.deepEqual(LOADING_PERFORMANCE_CONTRACT.uiMotionCompositorOnly, ['transform', 'opacity']);
 });
