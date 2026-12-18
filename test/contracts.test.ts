@@ -193,8 +193,11 @@ test('quiet luxury, 3D diegetic telemetry, transient feedback, tactical helper, 
   assert.equal(INSPECTOR_MATRIX_CONTRACT.deckViewMode, 'grouped-visual-card-matrix');
   assert.equal(INSPECTOR_MATRIX_CONTRACT.forbidHeavyBackdropBlur, true);
 
-  assert.equal(LOADING_PERFORMANCE_CONTRACT.homeZero3dRequests, true);
-  assert.equal(LOADING_PERFORMANCE_CONTRACT.lazyLoad3dOnMatchEntry, true);
+  assert.deepEqual(LOADING_PERFORMANCE_CONTRACT.homeStageModes, [
+    'progressive-3d-showcase', 'instant-poster-deferred-3d',
+  ]);
+  assert.equal(LOADING_PERFORMANCE_CONTRACT.forbidBlockingHomeFirstPaintOn3d, true);
+  assert.equal(LOADING_PERFORMANCE_CONTRACT.requireHome3dShowcaseMinimalSubset, true);
   assert.equal(LOADING_PERFORMANCE_CONTRACT.requirePersistentCanvas, true);
   assert.equal(LOADING_PERFORMANCE_CONTRACT.requireShaderAndTextureWarmup, true);
   assert.deepEqual(LOADING_PERFORMANCE_CONTRACT.uiMotionCompositorOnly, ['transform', 'opacity']);

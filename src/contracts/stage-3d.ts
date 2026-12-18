@@ -40,8 +40,9 @@ export const DIEGETIC_TELEMETRY_CONTRACT = {
 } as const;
 
 export const LOADING_PERFORMANCE_CONTRACT = {
-  homeZero3dRequests: true,
-  lazyLoad3dOnMatchEntry: true,
+  homeStageModes: ['progressive-3d-showcase', 'instant-poster-deferred-3d'] as const,
+  forbidBlockingHomeFirstPaintOn3d: true,
+  requireHome3dShowcaseMinimalSubset: true,
   progressiveSecondaryProps: true,
   requirePersistentCanvas: true,
   requireShaderAndTextureWarmup: true,
